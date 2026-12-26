@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Setlist: chord sheets and a click for the stage</title>
+<meta name="description" content="A Windows app in development that turns a Spotify playlist into a set of chord sheets, with transpose, capo and a metronome click.">
+<meta name="theme-color" content="#121416">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23121416'/%3E%3Cpath d='M7 10h18M7 16h18M7 22h11' stroke='%23F2B552' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:dark;--bg:#121416;--text:#f0e6da;--soft:#c9bcad;--line:#3b362f;--amber:#f2b552}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:1.0625rem/1.6 "Noto Sans","Segoe UI",system-ui,sans-serif}
+main,footer{max-width:66rem;margin:0 auto;padding:0 1.5rem}
+header{padding:4.5rem 0 2.5rem;max-width:42rem}
+.name{color:var(--amber);font-weight:700;font-size:1.25rem;margin:0 0 1rem}
+h1{font-size:clamp(2rem,5vw,3.25rem);line-height:1.12;letter-spacing:-.02em;margin:0 0 1.25rem;text-wrap:balance}
+header p{margin:0 0 1rem}
+.status{color:var(--soft)}
+img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:2rem 2.5rem;margin:3.5rem 0}
+dt{font-weight:700;margin-bottom:.25rem}
+dd{margin:0;color:var(--soft)}
+footer{padding-bottom:3rem}
+footer div{border-top:1px solid var(--line);padding-top:1.5rem}
+footer p{margin:0 0 .5rem}
+.credit{font-size:1.125rem}
+.small{color:var(--soft);font-size:.9375rem}
+a{color:var(--amber);text-underline-offset:.2em}
+a:focus-visible{outline:2px solid var(--amber);outline-offset:4px;border-radius:2px}
+@media(max-width:40rem){header{padding-top:2.5rem}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="name">Setlist</p>
+<h1>Chord sheets and a click for the whole set</h1>
+<p>Setlist is a Windows app for performers. It takes the songs from a Spotify playlist and keeps a chord sheet for each one, in your key and at the right tempo.</p>
+<p class="status">In development. There is no public download yet.</p>
+</header>
+<img src="stage-screen.png" width="1280" height="800" alt="Setlist showing Amazing Grace with chords above the lyrics, and controls for key, capo, tempo, time signature and click along the bottom">
+<dl>
+<div><dt>Start from a playlist</dt><dd>Import a Spotify playlist and its songs become your set, in the same order.</dd></div>
+<div><dt>Change the key</dt><dd>Transpose a song or set a capo, and the chords change with it.</dd></div>
+<div><dt>Play to a click</dt><dd>Each song has its own tempo and time signature. Look them up, type them or tap them in.</dd></div>
+<div><dt>Keep your songs</dt><dd>Songs are stored in the open OpenSong format, so other programs can read them.</dd></div>
+<div><dt>Print the set</dt><dd>Save one song or a whole playlist as a PDF, in the key you play it.</dd></div>
+</dl>
+</main>
+<footer><div>
+<p class="credit">Tempo data by <a href="https://getsongbpm.com">GetSongBPM.com</a></p>
+<p class="small">Setlist is not affiliated with or endorsed by Spotify.</p>
+</div></footer>
+</body>
+</html>
